@@ -20,12 +20,12 @@ Planned dates are estimates. They're recalibrated at the end of every stage base
 | 6 | Docker | 15–20 | — | done | ✅ |
 | 7 | Kubernetes | 15–25 | — | done | ✅ |
 | 8 | Ansible | 10–15 | — | done | ✅ |
-| 9 | [AWS](stages/09-aws) | playlist ✅ 23 Nov · labs | Tue 1 Dec 2026 (moved: busy week + 2-day break) | | 🔄 Labs (paused until Sun 29) |
-| 10 | [Git / GitHub](stages/10-git) | 4–6 | ~ early Dec 2026 | | ⏳ |
-| 11 | [Terraform](stages/11-terraform) | 10–14 | ~ late Dec 2026 | | ⏳ |
-| 12 | [CI/CD — Jenkins + GitHub Actions](stages/12-cicd) | 12–18 | ~ mid Jan 2027 | | ⏳ |
-| 13 | [Observability — Prometheus, Grafana, logs, alerts](stages/13-observability) | 10–14 | ~ early Feb 2027 | | ⏳ |
-| 14 | [Capstone project](stages/14-capstone) | 15–25 | ~ early Mar 2027 | | ⏳ |
+| 9 | [AWS](stages/09-aws) | playlist + labs | was Thu 26 Nov | 26 Dec 2026 | ✅ (2 small fixes open, see review) |
+| 10 | [Git / GitHub](stages/10-git) | 4–6 | ~ early Jan 2027 | | ⏳ Next |
+| 11 | [Terraform](stages/11-terraform) | 10–14 | ~ late Jan 2027 | | ⏳ |
+| 12 | [CI/CD — Jenkins + GitHub Actions](stages/12-cicd) | 12–18 | ~ mid Feb 2027 | | ⏳ |
+| 13 | [Observability — Prometheus, Grafana, logs, alerts](stages/13-observability) | 10–14 | ~ early Mar 2027 | | ⏳ |
+| 14 | [Capstone project](stages/14-capstone) | 15–25 | ~ early Apr 2027 | | ⏳ |
 
 **How each stage works:** about 1 hour of study a day (15 minutes minimum), then a 2–3 day lab sprint. Each stage has `tasks.md` (Basic → Intermediate → Advanced), `notes.md`, and `solutions/` holding code, configs and screenshots.
 
