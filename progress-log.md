@@ -15,3 +15,4 @@ Format: `YYYY-MM-DD | stage | minutes | what I did | blockers`
 | 2026-12-17 | 09-aws | — | Restarted. Task 6 (RDS): first DB landed in the default VPC — recreated in the custom VPC with private subnet group + rds-sg | Default VPC trap |
 | 2026-12-18 → 12-25 | 09-aws | — | Concept work: VPC/AZ/subnet layout, build order, public vs private subnets, security groups | Felt lost on the big picture |
 | 2026-12-26 | 09-aws | — | Task 7 (alarm + dashboard), Tasks A–D done. Full solutions file submitted and reviewed. AWS stage closed | — |
+| 2026-12-27 | 10-git | — | Git stage planned: 5 study nights (27–31 Dec) + labs 1–3 Jan | — |
