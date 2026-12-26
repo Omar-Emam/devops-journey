@@ -2,11 +2,11 @@
 
 Reviewed 26 Dec 2026 against `solutions/AWS_Labs_Solution.docx`.
 
-**Verdict: stage passed.** 13 of 15 tasks fully proven. Two small fixes are open (below).
+**Verdict: stage passed.** Both follow-up fixes were done on 27 Dec 2026.
 
-## Open fixes
-- [ ] **Security (urgent):** the Task 1 terminal screenshot showed dev-user's access key and secret. It's covered in the uploaded copy, but the key itself must be **deactivated and deleted** in IAM (dev-user → Security credentials).
-- [ ] **Task 7:** the alarm has no notification action and was in *Insufficient data*. Add an SNS topic with your email as the alarm action, point the alarm at a running instance, and add a CPUUtilization graph to the dashboard.
+## Follow-up fixes (done)
+- [x] **Security (urgent):** the Task 1 terminal screenshot showed dev-user's access key and secret. It's covered in the uploaded copy, but the key itself must be **deactivated and deleted** in IAM (dev-user → Security credentials).
+- [x] **Task 7:** the alarm has no notification action and was in *Insufficient data*. Add an SNS topic with your email as the alarm action, point the alarm at a running instance, and add a CPUUtilization graph to the dashboard.
 
 ## Task by task
 | Task | Result | Notes |
