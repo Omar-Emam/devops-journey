@@ -21,7 +21,7 @@ Planned dates are estimates. They're recalibrated at the end of every stage base
 | 7 | Kubernetes | 15–25 | — | done | ✅ |
 | 8 | Ansible | 10–15 | — | done | ✅ |
 | 9 | [AWS](stages/09-aws) | playlist + labs | was Thu 26 Nov | 26 Dec 2026 | ✅ (2 small fixes open, see review) |
-| 10 | [Git / GitHub](stages/10-git) | 5 + labs | Sun 3 Jan 2027 | | 🔄 Studying |
+| 10 | [Git / GitHub](stages/10-git) | study by Sat 2 Jan + labs | Tue 5 Jan 2027 | | 🔄 Studying |
 | 11 | [Terraform](stages/11-terraform) | 10–14 | ~ late Jan 2027 | | ⏳ |
 | 12 | [CI/CD — Jenkins + GitHub Actions](stages/12-cicd) | 12–18 | ~ mid Feb 2027 | | ⏳ |
 | 13 | [Observability — Prometheus, Grafana, logs, alerts](stages/13-observability) | 10–14 | ~ early Mar 2027 | | ⏳ |
