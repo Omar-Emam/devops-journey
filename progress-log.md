@@ -17,3 +17,4 @@ Format: `YYYY-MM-DD | stage | minutes | what I did | blockers`
 | 2026-12-26 | 09-aws | — | Task 7 (alarm + dashboard), Tasks A–D done. Full solutions file submitted and reviewed. AWS stage closed | — |
 | 2026-12-27 | 10-git | — | Git stage planned: 5 study nights (27–31 Dec) + labs 1–3 Jan | — |
 | 2026-12-27 | 09-aws | — | Both AWS follow-up fixes done (exposed access key removed; Task 7 alarm fixed) | — |
+| 2026-12-27 | 10-git | — | Started Colt Steele's Git & Github Bootcamp | — |
