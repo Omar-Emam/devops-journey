@@ -19,3 +19,4 @@ Format: `YYYY-MM-DD | stage | minutes | what I did | blockers`
 | 2026-12-27 | 09-aws | — | Both AWS follow-up fixes done (exposed access key removed; Task 7 alarm fixed) | — |
 | 2026-12-27 | 10-git | — | Started Colt Steele's Git & Github Bootcamp | — |
 | 2026-12-28 | 10-git | — | Colt Steele course: first 5 of 20 sections done | — |
+| 2026-12-28 | 10-git | ~60 | Section 6 (Working With Branches) done — 6 of 20 | — |
