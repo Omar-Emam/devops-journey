@@ -5,7 +5,7 @@
 | Phase | Deadline |
 |---|---|
 | Study (whole topic) | **Sat 2 Jan 2027** |
-| Labs (tasks file arrives before the study deadline) | **Tue 5 Jan 2027** |
+| Labs ([tasks.md](tasks.md): Basic Sun 3, Intermediate Mon 4, Advanced Tue 5) | **Tue 5 Jan 2027** |
 
 ## Resources (picked from what the community recommends most)
 1. **Main course — Colt Steele, *The Git & Github Bootcamp* (Udemy):** https://www.udemy.com/course/git-and-github-bootcamp/
