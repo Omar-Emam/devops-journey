@@ -21,3 +21,4 @@ Format: `YYYY-MM-DD | stage | minutes | what I did | blockers`
 | 2026-12-28 | 10-git | — | Colt Steele course: first 5 of 20 sections done | — |
 | 2026-12-28 | 10-git | ~60 | Section 6 (Working With Branches) done — 6 of 20 | — |
 | 2026-12-30 | 10-git | — | Sections 7–9 done (merging, diff, stash) — 9 of 20. Git labs file delivered | — |
+| 2026-12-31 | 10-git | — | Sections 10–11 done (undoing changes, GitHub basics) — 11 of 20 | — |
