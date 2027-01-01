@@ -26,6 +26,7 @@ Planned dates are estimates. They're recalibrated at the end of every stage base
 | 12 | [CI/CD — Jenkins + GitHub Actions](stages/12-cicd) | 12–18 | ~ mid Feb 2027 | | ⏳ |
 | 13 | [Observability — Prometheus, Grafana, logs, alerts](stages/13-observability) | 10–14 | ~ early Mar 2027 | | ⏳ |
 | 14 | [Capstone project](stages/14-capstone) | 15–25 | ~ early Apr 2027 | | ⏳ |
+| 15 | [System design & cloud patterns](stages/15-system-design) | patterns ~1 wk + practice designs 2–3 wks | after the capstone, alongside certifications | | ⏳ |
 
 **How each stage works:** about 1 hour of study a day (15 minutes minimum), then a 2–3 day lab sprint. Each stage has `tasks.md` (Basic → Intermediate → Advanced), `notes.md`, and `solutions/` holding code, configs and screenshots.
 
